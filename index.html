@@ -1,0 +1,2963 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Documentation - Interaktive Lernplattform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fab fa-java"></i> Java Documentation</h1>
+                <p>Interaktive Lernplattform für Java-Entwicklung</p>
+            </div>
+        </header>
+
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-list"></i> Themen</h3>
+            </div>
+            <ul class="topic-list">
+                <li class="topic-item active" data-topic="1">
+                    <i class="fas fa-play-circle"></i>
+                    <span>01 - Introduction to Java</span>
+                </li>
+                <li class="topic-item" data-topic="2">
+                    <i class="fas fa-code"></i>
+                    <span>02 - Variables</span>
+                </li>
+                <li class="topic-item" data-topic="3">
+                    <i class="fas fa-keyboard"></i>
+                    <span>03 - User Input</span>
+                </li>
+                <li class="topic-item" data-topic="4">
+                    <i class="fas fa-star"></i>
+                    <span>04 - Mad Libs Game</span>
+                </li>
+                <li class="topic-item" data-topic="5">
+                    <i class="fas fa-calculator"></i>
+                    <span>05 - Arithmetic</span>
+                </li>
+                <li class="topic-item" data-topic="6">
+                    <i class="fas fa-star"></i>
+                    <span>06 - Shopping Cart Program</span>
+                </li>
+                <li class="topic-item" data-topic="7">
+                    <i class="fas fa-question-circle"></i>
+                    <span>07 - If Statements</span>
+                </li>
+                <li class="topic-item" data-topic="8">
+                    <i class="fas fa-random"></i>
+                    <span>08 - Random Numbers</span>
+                </li>
+                <li class="topic-item" data-topic="9">
+                    <i class="fas fa-square-root-alt"></i>
+                    <span>09 - Math Class</span>
+                </li>
+                <li class="topic-item" data-topic="10">
+                    <i class="fas fa-print"></i>
+                    <span>10 - Printf</span>
+                </li>
+                <li class="topic-item" data-topic="11">
+                    <i class="fas fa-coins"></i>
+                    <span>11 - Compound Interest</span>
+                </li>
+                <li class="topic-item" data-topic="12">
+                    <i class="fas fa-ticket-alt"></i>
+                    <span>12 - Nested If Statements</span>
+                </li>
+                <li class="topic-item" data-topic="13">
+                    <i class="fas fa-font"></i>
+                    <span>13 - String Methods</span>
+                </li>
+                <li class="topic-item" data-topic="14">
+                    <i class="fas fa-at"></i>
+                    <span>14 - Substrings</span>
+                </li>
+                <li class="topic-item" data-topic="15">
+                    <i class="fas fa-weight-hanging"></i>
+                    <span>15 - Weight Converter</span>
+                </li>
+                <li class="topic-item" data-topic="16">
+                    <i class="fas fa-question"></i>
+                    <span>16 - Ternary Operator</span>
+                </li>
+                <li class="topic-item" data-topic="17">
+                    <i class="fas fa-thermometer-half"></i>
+                    <span>17 - Temperature Converter</span>
+                </li>
+                <li class="topic-item" data-topic="18">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>18 - Enhanced Switches</span>
+                </li>
+                <!-- Weitere Themen werden dynamisch hinzugefügt -->
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Topic 1: Introduction to Java -->
+                <div class="topic-content active" id="topic-1">
+                    <div class="topic-header">
+                        <h2><i class="fab fa-java"></i> Introduction to Java ☕</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Anfänger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 10 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist Java?</h3>
+                        <p>Java ist eine der beliebtesten Programmiersprachen weltweit. Sie wurde 1995 von Sun Microsystems entwickelt und ist heute eine der wichtigsten Sprachen für die Entwicklung von Anwendungen, Web-Services und mobilen Apps.</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Warum Java lernen?</h4>
+                            <ul>
+                                <li><strong>Plattformunabhängig:</strong> "Write once, run anywhere" - Java-Code läuft auf allen Betriebssystemen</li>
+                                <li><strong>Objektorientiert:</strong> Moderne Programmierkonzepte für sauberen, wartbaren Code</li>
+                                <li><strong>Große Community:</strong> Umfangreiche Bibliotheken und aktive Entwicklergemeinschaft</li>
+                                <li><strong>Karrierechancen:</strong> Hohe Nachfrage nach Java-Entwicklern</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Was brauchen Sie zum Start?</h3>
+                        <p>Um mit Java zu programmieren, benötigen Sie zwei wichtige Komponenten:</p>
+                        
+                        <div class="setup-grid">
+                            <div class="setup-item">
+                                <h4><i class="fas fa-download"></i> JDK (Java Development Kit)</h4>
+                                <p>Das JDK enthält den Java-Compiler und alle notwendigen Tools zum Entwickeln von Java-Programmen.</p>
+                                <a href="https://www.oracle.com/java/technologies/downloads/" target="_blank" class="btn btn-primary">
+                                    <i class="fas fa-external-link-alt"></i> JDK herunterladen
+                                </a>
+                            </div>
+                            <div class="setup-item">
+                                <h4><i class="fas fa-code"></i> IDE (Integrated Development Environment)</h4>
+                                <p>Eine IDE ist Ihre Arbeitsumgebung zum Schreiben, Testen und Debuggen von Java-Code.</p>
+                                <a href="https://code.visualstudio.com/" target="_blank" class="btn btn-secondary">
+                                    <i class="fas fa-external-link-alt"></i> Visual Studio Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-play"></i> Ihr erstes Java-Programm</h3>
+                        <p>Jedes Java-Programm beginnt mit einer <code>main</code>-Methode. Diese ist der Einstiegspunkt, an dem Ihr Programm startet.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Main.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code1')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code1" class="language-java">public class Main {
+    public static void main(String[] args) {
+        // Dies ist mein erstes Java-Programm
+        
+        /*
+        Dies ist ein
+        mehrzeiliger
+        Kommentar
+        */
+        
+        System.out.println("Ich mag Pizza!");
+        System.out.println("Es schmeckt wirklich gut!");
+        System.out.println("Kauf mir Pizza!");
+    }
+}</code></pre>
+                        </div>
+
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Code-Erklärung:</h4>
+                            <ul>
+                                <li><code>public class Main</code> - Definiert eine öffentliche Klasse namens "Main"</li>
+                                <li><code>public static void main(String[] args)</code> - Die Hauptmethode, die beim Start ausgeführt wird</li>
+                                <li><code>System.out.println()</code> - Gibt Text in der Konsole aus</li>
+                                <li><code>//</code> - Einzeiliger Kommentar</li>
+                                <li><code>/* */</code> - Mehrzeiliger Kommentar</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-terminal"></i> Ausgabe-Methoden</h3>
+                        <p>Java bietet verschiedene Möglichkeiten, Text auszugeben:</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Ausgabe-Varianten</h4>
+                                <button class="copy-btn" onclick="copyCode('code2')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code2" class="language-java">public class OutputExamples {
+    public static void main(String[] args) {
+        // print() - ohne Zeilenumbruch
+        System.out.print("Hallo ");
+        System.out.print("Welt!");
+        
+        // println() - mit Zeilenumbruch
+        System.out.println("Hallo Welt!");
+        
+        // Escape-Sequenz \n für Zeilenumbruch
+        System.out.print("Zeile 1\nZeile 2\nZeile 3");
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-rocket"></i> Praktische Anwendung</h3>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Idee: Persönlicher Begrüßungsbot</h4>
+                            <p>Erstellen Sie ein Programm, das Sie persönlich begrüßt und Informationen über sich ausgibt. Nutzen Sie verschiedene Ausgabe-Methoden, um eine strukturierte Darstellung zu erstellen.</p>
+                            
+                            <div class="challenge-box">
+                                <h5><i class="fas fa-trophy"></i> Herausforderung:</h5>
+                                <p>Schreiben Sie ein Programm, das:</p>
+                                <ul>
+                                    <li>Ihren Namen ausgibt</li>
+                                    <li>Ihr Lieblingshobby erwähnt</li>
+                                    <li>Ein Zitat oder Motto anzeigt</li>
+                                    <li>Kommentare zur Erklärung hinzufügt</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-tools"></i> Tipps & Tricks</h3>
+                        <div class="tips-grid">
+                            <div class="tip-item">
+                                <h4><i class="fas fa-keyboard"></i> Shortcuts</h4>
+                                <p>In VS Code: <code>sout</code> + Tab = <code>System.out.println()</code></p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-comment"></i> Kommentare</h4>
+                                <p>Nutzen Sie Kommentare, um Ihren Code zu dokumentieren</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-play"></i> Ausführen</h4>
+                                <p>Strg + F5 oder F5 zum Ausführen des Programms</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-bug"></i> Debugging</h4>
+                                <p>Setzen Sie Breakpoints mit F9 zum Debuggen</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(2)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Variables
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 2: Variables -->
+                <div class="topic-content" id="topic-2">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-code"></i> Variables ❎</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Anfänger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 20 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was sind Variablen?</h3>
+                        <p>Variablen sind wiederverwendbare Container für Werte. Sie verhalten sich so, als wären sie der Wert, den sie enthalten. In Java gibt es verschiedene Datentypen, die unterschiedliche Arten von Daten speichern können.</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Zwei Kategorien von Variablen</h4>
+                            <div class="variable-types">
+                                <div class="type-category">
+                                    <h5><span class="type-badge primitive">Primitive Datentypen</span></h5>
+                                    <p>Einfache Werte, die direkt im Speicher (Stack) gespeichert werden</p>
+                                    <ul>
+                                        <li><code>int</code> - Ganze Zahlen</li>
+                                        <li><code>double</code> - Dezimalzahlen</li>
+                                        <li><code>char</code> - Einzelne Zeichen</li>
+                                        <li><code>boolean</code> - Wahrheitswerte (true/false)</li>
+                                    </ul>
+                                </div>
+                                <div class="type-category">
+                                    <h5><span class="type-badge reference">Referenz-Datentypen</span></h5>
+                                    <p>Speichern Speicheradressen, die auf Objekte im Heap zeigen</p>
+                                    <ul>
+                                        <li><code>String</code> - Zeichenketten</li>
+                                        <li><code>Array</code> - Arrays</li>
+                                        <li><code>Object</code> - Objekte</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Variablen erstellen</h3>
+                        <p>Das Erstellen einer Variablen erfolgt in zwei Schritten:</p>
+                        <ol>
+                            <li><strong>Deklaration:</strong> Datentyp und Name der Variablen festlegen</li>
+                            <li><strong>Zuweisung:</strong> Einen Wert der Variablen zuweisen</li>
+                        </ol>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Grundlegende Variablen-Deklaration</h4>
+                                <button class="copy-btn" onclick="copyCode('code2-1')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code2-1" class="language-java">public class Main {
+    public static void main(String[] args) {
+        // ❎ Variable = Ein wiederverwendbarer Container für einen Wert
+        // Eine Variable verhält sich so, als wäre sie der Wert, den sie enthält
+        
+        // Schritt 1: Deklaration
+        int age;
+        
+        // Schritt 2: Zuweisung
+        age = 21;
+        
+        // Oder beides in einem Schritt:
+        int year = 2025;
+        int quantity = 1;
+        
+        System.out.println("Alter: " + age);
+        System.out.println("Jahr: " + year);
+        System.out.println("Anzahl: " + quantity);
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-hashtag"></i> Primitive Datentypen</h3>
+                        
+                        <div class="data-type-section">
+                            <h4><i class="fas fa-calculator"></i> Integer (int)</h4>
+                            <p>Speichert ganze Zahlen ohne Dezimalstellen.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Integer-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code2-2')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code2-2" class="language-java">public class IntegerExample {
+    public static void main(String[] args) {
+        int age = 21;
+        int year = 2025;
+        int quantity = 1;
+        
+        System.out.println("Das Jahr ist " + year);
+        System.out.println("Anzahl: " + quantity);
+        
+        // Achtung: Integer können keine Dezimalzahlen speichern!
+        // int price = 19.99; // ❌ Fehler!
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="data-type-section">
+                            <h4><i class="fas fa-calculator"></i> Double</h4>
+                            <p>Speichert Zahlen mit Dezimalstellen.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Double-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code2-3')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code2-3" class="language-java">public class DoubleExample {
+    public static void main(String[] args) {
+        double price = 19.99;
+        double gpa = 3.5;
+        double temperature = -12.5;
+        
+        System.out.println("Preis: $" + price);
+        System.out.println("Notendurchschnitt: " + gpa);
+        System.out.println("Temperatur: " + temperature + "°C");
+        
+        // Integer zu Double konvertieren
+        double converted = 25; // Wird zu 25.0
+        System.out.println("Konvertiert: " + converted);
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="data-type-section">
+                            <h4><i class="fas fa-font"></i> Char (Character)</h4>
+                            <p>Speichert einzelne Zeichen. Verwenden Sie einfache Anführungszeichen.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Char-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code2-4')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code2-4" class="language-java">public class CharExample {
+    public static void main(String[] args) {
+        char grade = 'A';
+        char symbol = '!';
+        char currency = '$';
+        
+        System.out.println("Note: " + grade);
+        System.out.println("Symbol: " + symbol);
+        System.out.println("Währung: " + currency);
+        
+        // Achtung: Einzelne Anführungszeichen verwenden!
+        // char error = "A"; // ❌ Fehler!
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="data-type-section">
+                            <h4><i class="fas fa-check-circle"></i> Boolean</h4>
+                            <p>Speichert Wahrheitswerte: <code>true</code> oder <code>false</code>.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Boolean-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code2-5')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code2-5" class="language-java">public class BooleanExample {
+    public static void main(String[] args) {
+        boolean isStudent = true;
+        boolean forSale = false;
+        boolean isOnline = true;
+        
+        System.out.println("Ist Student: " + isStudent);
+        System.out.println("Zu verkaufen: " + forSale);
+        System.out.println("Online: " + isOnline);
+        
+        // Boolean in if-Statements verwenden
+        if (isStudent) {
+            System.out.println("Sie sind ein Student!");
+        } else {
+            System.out.println("Sie sind kein Student.");
+        }
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-quote-left"></i> String (Referenz-Datentyp)</h3>
+                        <p>Strings sind eine Reihe von Zeichen. Verwenden Sie doppelte Anführungszeichen.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> String-Beispiele</h4>
+                                <button class="copy-btn" onclick="copyCode('code2-6')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code2-6" class="language-java">public class StringExample {
+    public static void main(String[] args) {
+        String name = "Max Mustermann";
+        String food = "Pizza";
+        String email = "max@example.com";
+        String car = "Mustang";
+        String color = "rot";
+        
+        System.out.println("Name: " + name);
+        System.out.println("Lieblingsessen: " + food);
+        System.out.println("E-Mail: " + email);
+        
+        // String-Konkatenation (Verbindung)
+        System.out.println("Hallo " + name);
+        System.out.println("Ihre Wahl: " + color + " " + car);
+        
+        // Achtung: Doppelte Anführungszeichen verwenden!
+        // String error = 'Hallo'; // ❌ Fehler!
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-puzzle-piece"></i> Praktisches Beispiel</h3>
+                        <p>Kombinieren Sie verschiedene Variablentypen in einem realistischen Szenario.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Auto-Konfigurator</h4>
+                                <button class="copy-btn" onclick="copyCode('code2-7')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code2-7" class="language-java">public class CarConfigurator {
+    public static void main(String[] args) {
+        // Auto-Details
+        String car = "Mustang";
+        String color = "rot";
+        int year = 2025;
+        double price = 199999.99;
+        char currency = '$';
+        boolean forSale = true;
+        
+        // Ausgabe der Konfiguration
+        System.out.println("Ihre Wahl: " + color + " " + year + " " + car);
+        System.out.println("Preis: " + currency + price);
+        
+        // Verfügbarkeitsprüfung
+        if (forSale) {
+            System.out.println("Es gibt einen " + car + " zu verkaufen");
+        } else {
+            System.out.println("Der " + car + " ist nicht verfügbar");
+        }
+        
+        // Zusätzliche Informationen
+        System.out.println("Sie sind " + year + " Jahre alt");
+        System.out.println("Ihr Notendurchschnitt ist " + 3.5);
+        System.out.println("Ihre Note ist " + 'A');
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-rocket"></i> Praktische Anwendung</h3>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Idee: Persönliches Profil-System</h4>
+                            <p>Erstellen Sie ein Programm, das ein persönliches Profil erstellt und verschiedene Informationen über Sie ausgibt. Nutzen Sie alle gelernten Datentypen.</p>
+                            
+                            <div class="challenge-box">
+                                <h5><i class="fas fa-trophy"></i> Herausforderung:</h5>
+                                <p>Erstellen Sie ein Programm mit folgenden Variablen:</p>
+                                <ul>
+                                    <li><strong>String:</strong> Ihr vollständiger Name</li>
+                                    <li><strong>int:</strong> Ihr Alter</li>
+                                    <li><strong>double:</strong> Ihre Körpergröße in Metern</li>
+                                    <li><strong>char:</strong> Ihr Lieblingsbuchstabe</li>
+                                    <li><strong>boolean:</strong> Ob Sie programmieren können</li>
+                                </ul>
+                                <p>Kombinieren Sie alle Variablen in einer aussagekräftigen Ausgabe!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-tools"></i> Tipps & Tricks</h3>
+                        <div class="tips-grid">
+                            <div class="tip-item">
+                                <h4><i class="fas fa-tag"></i> Namenskonventionen</h4>
+                                <p>Verwenden Sie <strong>camelCase</strong> für Variablennamen: <code>isStudent</code>, <code>userName</code></p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-quote-left"></i> Anführungszeichen</h4>
+                                <p><code>char</code> = einfache Anführungszeichen <code>'A'</code><br>
+                                <code>String</code> = doppelte Anführungszeichen <code>"Hallo"</code></p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-plus"></i> String-Konkatenation</h4>
+                                <p>Verwenden Sie <code>+</code> zum Verbinden von Strings und Variablen</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-exclamation-triangle"></i> Häufige Fehler</h4>
+                                <p>Vergessen Sie nicht das Semikolon <code>;</code> am Ende jeder Anweisung</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(3)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: User Input
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 3: User Input -->
+                <div class="topic-content" id="topic-3">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-keyboard"></i> User Input ⌨️</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Anfänger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 15 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist User Input?</h3>
+                        <p>User Input ermöglicht es Ihren Java-Programmen, Daten vom Benutzer zu empfangen. Dies macht Ihre Programme interaktiv und dynamisch. In Java verwenden wir dafür die <code>Scanner</code>-Klasse.</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Der Input-Prozess</h4>
+                            <div class="process-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Input empfangen</h5>
+                                        <p>Benutzer gibt Daten ein</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Daten verarbeiten</h5>
+                                        <p>Programm verarbeitet die Eingabe</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Output produzieren</h5>
+                                        <p>Programm gibt Ergebnis aus</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Scanner einrichten</h3>
+                        <p>Um User Input zu verwenden, müssen Sie die Scanner-Klasse importieren und ein Scanner-Objekt erstellen.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Scanner-Grundlagen</h4>
+                                <button class="copy-btn" onclick="copyCode('code3-1')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code3-1" class="language-java">import java.util.Scanner; // Import-Statement am Anfang der Datei
+
+public class Main {
+    public static void main(String[] args) {
+        // Scanner-Objekt erstellen
+        Scanner scanner = new Scanner(System.in);
+        
+        // WICHTIG: Scanner am Ende schließen
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Wichtige Punkte:</h4>
+                            <ul>
+                                <li><code>import java.util.Scanner;</code> - Muss am Anfang der Datei stehen</li>
+                                <li><code>Scanner scanner = new Scanner(System.in);</code> - Erstellt Scanner-Objekt</li>
+                                <li><code>scanner.close();</code> - Schließt Scanner (gute Praxis)</li>
+                                <li><code>System.in</code> - Liest von der Tastatur</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-hashtag"></i> Verschiedene Input-Methoden</h3>
+                        
+                        <div class="input-method-section">
+                            <h4><i class="fas fa-quote-left"></i> String Input</h4>
+                            <p>Verwenden Sie <code>nextLine()</code> für vollständige Zeilen oder <code>next()</code> für einzelne Wörter.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> String Input-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code3-2')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code3-2" class="language-java">import java.util.Scanner;
+
+public class StringInput {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Vollständige Zeile lesen (mit Leerzeichen)
+        System.out.print("Geben Sie Ihren vollständigen Namen ein: ");
+        String fullName = scanner.nextLine();
+        
+        // Einzelnes Wort lesen (ohne Leerzeichen)
+        System.out.print("Geben Sie Ihr Lieblingsessen ein: ");
+        String food = scanner.next();
+        
+        System.out.println("Hallo " + fullName);
+        System.out.println("Sie mögen " + food);
+        
+        scanner.close();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="input-method-section">
+                            <h4><i class="fas fa-hashtag"></i> Integer Input</h4>
+                            <p>Verwenden Sie <code>nextInt()</code> für ganze Zahlen.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Integer Input-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code3-3')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code3-3" class="language-java">import java.util.Scanner;
+
+public class IntegerInput {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.print("Geben Sie Ihr Alter ein: ");
+        int age = scanner.nextInt();
+        
+        System.out.print("Geben Sie Ihr Geburtsjahr ein: ");
+        int birthYear = scanner.nextInt();
+        
+        int currentYear = 2025;
+        int calculatedAge = currentYear - birthYear;
+        
+        System.out.println("Sie sind " + age + " Jahre alt");
+        System.out.println("Berechnet: " + calculatedAge + " Jahre");
+        
+        scanner.close();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="input-method-section">
+                            <h4><i class="fas fa-calculator"></i> Double Input</h4>
+                            <p>Verwenden Sie <code>nextDouble()</code> für Dezimalzahlen.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Double Input-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code3-4')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code3-4" class="language-java">import java.util.Scanner;
+
+public class DoubleInput {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.print("Geben Sie Ihre Körpergröße in Metern ein: ");
+        double height = scanner.nextDouble();
+        
+        System.out.print("Geben Sie Ihr Gewicht in kg ein: ");
+        double weight = scanner.nextDouble();
+        
+        // BMI berechnen
+        double bmi = weight / (height * height);
+        
+        System.out.println("Ihre Körpergröße: " + height + " m");
+        System.out.println("Ihr Gewicht: " + weight + " kg");
+        System.out.println("Ihr BMI: " + String.format("%.2f", bmi));
+        
+        scanner.close();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="input-method-section">
+                            <h4><i class="fas fa-check-circle"></i> Boolean Input</h4>
+                            <p>Verwenden Sie <code>nextBoolean()</code> für Wahrheitswerte.</p>
+                            
+                            <div class="code-example">
+                                <div class="code-header">
+                                    <h4><i class="fas fa-code"></i> Boolean Input-Beispiele</h4>
+                                    <button class="copy-btn" onclick="copyCode('code3-5')">
+                                        <i class="fas fa-copy"></i> Kopieren
+                                    </button>
+                                </div>
+                                <pre><code id="code3-5" class="language-java">import java.util.Scanner;
+
+public class BooleanInput {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.print("Sind Sie Student? (true/false): ");
+        boolean isStudent = scanner.nextBoolean();
+        
+        System.out.print("Haben Sie einen Führerschein? (true/false): ");
+        boolean hasLicense = scanner.nextBoolean();
+        
+        System.out.println("Student: " + isStudent);
+        System.out.println("Führerschein: " + hasLicense);
+        
+        if (isStudent && hasLicense) {
+            System.out.println("Sie sind ein Student mit Führerschein!");
+        } else if (isStudent) {
+            System.out.println("Sie sind ein Student ohne Führerschein.");
+        } else {
+            System.out.println("Sie sind kein Student.");
+        }
+        
+        scanner.close();
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Häufiges Problem: Input Buffer</h3>
+                        <p>Ein häufiges Problem tritt auf, wenn Sie nach einem <code>nextInt()</code> oder <code>nextDouble()</code> einen String lesen möchten.</p>
+                        
+                        <div class="warning-box">
+                            <h4><i class="fas fa-exclamation-triangle"></i> Das Problem</h4>
+                            <p>Wenn Sie eine Zahl eingeben und Enter drücken, bleibt ein Zeilenumbruch im Input-Buffer, der von <code>nextLine()</code> gelesen wird.</p>
+                        </div>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Problem und Lösung</h4>
+                                <button class="copy-btn" onclick="copyCode('code3-6')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code3-6" class="language-java">import java.util.Scanner;
+
+public class InputBufferProblem {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.print("Geben Sie Ihr Alter ein: ");
+        int age = scanner.nextInt();
+        
+        // LÖSUNG: Input-Buffer leeren
+        scanner.nextLine(); // Zeilenumbruch "verbrauchen"
+        
+        System.out.print("Geben Sie Ihre Lieblingsfarbe ein: ");
+        String color = scanner.nextLine();
+        
+        System.out.println("Sie sind " + age + " Jahre alt");
+        System.out.println("Ihre Lieblingsfarbe ist " + color);
+        
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-puzzle-piece"></i> Praktisches Beispiel: Rechteck-Fläche</h3>
+                        <p>Berechnen Sie die Fläche eines Rechtecks mit Benutzereingaben.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Rechteck-Flächenrechner</h4>
+                                <button class="copy-btn" onclick="copyCode('code3-7')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code3-7" class="language-java">import java.util.Scanner;
+
+public class RectangleArea {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Variablen deklarieren
+        double width = 0;
+        double height = 0;
+        double area = 0;
+        
+        // Benutzereingaben
+        System.out.print("Geben Sie die Breite ein: ");
+        width = scanner.nextDouble();
+        
+        System.out.print("Geben Sie die Höhe ein: ");
+        height = scanner.nextDouble();
+        
+        // Fläche berechnen
+        area = width * height;
+        
+        // Ergebnis ausgeben
+        System.out.println("Die Fläche des Rechtecks beträgt: " + area + " cm²");
+        
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-puzzle-piece"></i> Erweiterte Anwendung: Persönliches Profil</h3>
+                        <p>Erstellen Sie ein interaktives Programm, das alle gelernten Input-Methoden kombiniert.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Vollständiges Profil-Programm</h4>
+                                <button class="copy-btn" onclick="copyCode('code3-8')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code3-8" class="language-java">import java.util.Scanner;
+
+public class PersonalProfile {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Persönliche Informationen sammeln
+        System.out.println("=== Persönliches Profil ===");
+        
+        System.out.print("Geben Sie Ihren vollständigen Namen ein: ");
+        String name = scanner.nextLine();
+        
+        System.out.print("Geben Sie Ihr Alter ein: ");
+        int age = scanner.nextInt();
+        
+        System.out.print("Geben Sie Ihre Körpergröße in Metern ein: ");
+        double height = scanner.nextDouble();
+        
+        System.out.print("Geben Sie Ihr Gewicht in kg ein: ");
+        double weight = scanner.nextDouble();
+        
+        // Input-Buffer leeren
+        scanner.nextLine();
+        
+        System.out.print("Geben Sie Ihre Lieblingsfarbe ein: ");
+        String favoriteColor = scanner.nextLine();
+        
+        System.out.print("Sind Sie Student? (true/false): ");
+        boolean isStudent = scanner.nextBoolean();
+        
+        // BMI berechnen
+        double bmi = weight / (height * height);
+        
+        // Profil ausgeben
+        System.out.println("\n=== Ihr Profil ===");
+        System.out.println("Name: " + name);
+        System.out.println("Alter: " + age + " Jahre");
+        System.out.println("Größe: " + height + " m");
+        System.out.println("Gewicht: " + weight + " kg");
+        System.out.println("BMI: " + String.format("%.2f", bmi));
+        System.out.println("Lieblingsfarbe: " + favoriteColor);
+        
+        if (isStudent) {
+            System.out.println("Status: Student");
+        } else {
+            System.out.println("Status: Nicht-Student");
+        }
+        
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-rocket"></i> Praktische Anwendung</h3>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Idee: Interaktiver Taschenrechner</h4>
+                            <p>Erstellen Sie einen einfachen Taschenrechner, der zwei Zahlen und eine Operation vom Benutzer entgegennimmt und das Ergebnis berechnet.</p>
+                            
+                            <div class="challenge-box">
+                                <h5><i class="fas fa-trophy"></i> Herausforderung:</h5>
+                                <p>Erstellen Sie ein Programm, das:</p>
+                                <ul>
+                                    <li>Zwei Zahlen vom Benutzer einliest</li>
+                                    <li>Eine Operation wählen lässt (+, -, *, /)</li>
+                                    <li>Das Ergebnis berechnet und anzeigt</li>
+                                    <li>Bei Division durch Null eine Fehlermeldung ausgibt</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-tools"></i> Tipps & Tricks</h3>
+                        <div class="tips-grid">
+                            <div class="tip-item">
+                                <h4><i class="fas fa-import"></i> Import-Statement</h4>
+                                <p>Vergessen Sie nicht <code>import java.util.Scanner;</code> am Anfang der Datei</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-times-circle"></i> Scanner schließen</h4>
+                                <p>Verwenden Sie <code>scanner.close();</code> am Ende des Programms</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-bug"></i> Input-Buffer Problem</h4>
+                                <p>Nach <code>nextInt()</code> oder <code>nextDouble()</code> immer <code>scanner.nextLine();</code> verwenden</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-question-circle"></i> Benutzerfreundlichkeit</h4>
+                                <p>Verwenden Sie klare Prompts und erklären Sie das erwartete Format</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(4)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Mad Libs Game
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 4: Mad Libs Game -->
+                <div class="topic-content" id="topic-4">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-star"></i> Mad Libs Game 📖</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Anfänger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 6 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist Mad Libs?</h3>
+                        <p>Mad Libs ist ein lustiges Wortspiel, bei dem Sie eine Geschichte mit Lücken erstellen und andere Personen bitten, diese mit verschiedenen Wortarten zu füllen. Das Ergebnis ist oft eine witzige oder unsinnige Geschichte!</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Wortarten lernen</h4>
+                            <div class="word-types">
+                                <div class="word-type">
+                                    <h5><i class="fas fa-ad"></i> Adjektiv</h5>
+                                    <p>Beschreibt etwas (schnell, langsam, billig, teuer)</p>
+                                    <div class="examples">Beispiele: <code>schnell</code>, <code>lustig</code>, <code>groß</code></div>
+                                </div>
+                                <div class="word-type">
+                                    <h5><i class="fas fa-user"></i> Nomen</h5>
+                                    <p>Person, Ort oder Ding (Gorilla, Harambe, Auto)</p>
+                                    <div class="examples">Beispiele: <code>Hund</code>, <code>Haus</code>, <code>Max</code></div>
+                                </div>
+                                <div class="word-type">
+                                    <h5><i class="fas fa-running"></i> Verb</h5>
+                                    <p>Handlung (schlafen, laufen, springen)</p>
+                                    <div class="examples">Beispiele: <code>laufen</code>, <code>schlafen</code>, <code>springen</code></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Grundlegendes Mad Libs Spiel</h3>
+                        <p>Erstellen Sie Ihr erstes Mad Libs Spiel mit Java! Wir sammeln verschiedene Wörter vom Benutzer und erstellen daraus eine lustige Geschichte.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Einfaches Mad Libs Spiel</h4>
+                                <button class="copy-btn" onclick="copyCode('code4-1')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code4-1" class="language-java">import java.util.Scanner;
+
+public class MadLibsGame {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Variablen für die verschiedenen Wortarten deklarieren
+        String adjective1;
+        String noun1;
+        String adjective2;
+        String verb1;
+        String adjective3;
+        
+        // Benutzer nach verschiedenen Wörtern fragen
+        System.out.print("Geben Sie ein Adjektiv ein (Beschreibung): ");
+        adjective1 = scanner.nextLine();
+        
+        System.out.print("Geben Sie ein Nomen ein (Tier oder Person): ");
+        noun1 = scanner.nextLine();
+        
+        System.out.print("Geben Sie ein Adjektiv ein (Beschreibung): ");
+        adjective2 = scanner.nextLine();
+        
+        System.out.print("Geben Sie ein Verb ein (endend mit -end): ");
+        verb1 = scanner.nextLine();
+        
+        System.out.print("Geben Sie ein Adjektiv ein (Beschreibung): ");
+        adjective3 = scanner.nextLine();
+        
+        // Die Geschichte mit den eingegebenen Wörtern erstellen
+        System.out.println("\nHeute ging ich in einen " + adjective1 + " Zoo.");
+        System.out.println("In einer Ausstellung sah ich einen " + noun1 + ".");
+        System.out.println(noun1 + " war " + adjective2 + " und " + verb1 + "!");
+        System.out.println("Ich war " + adjective3 + "!");
+        
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Code-Erklärung:</h4>
+                            <ul>
+                                <li><strong>Variablen deklarieren:</strong> Alle String-Variablen am Anfang definieren</li>
+                                <li><strong>Benutzer-Input:</strong> Mit <code>scanner.nextLine()</code> Wörter sammeln</li>
+                                <li><strong>Geschichte erstellen:</strong> Strings mit <code>+</code> verbinden</li>
+                                <li><strong>Scanner schließen:</strong> <code>scanner.close()</code> nicht vergessen</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-puzzle-piece"></i> Erweiterte Mad Libs Version</h3>
+                        <p>Erstellen Sie eine längere und detailliertere Geschichte mit mehr Wortarten und kreativeren Prompts.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Erweiterte Mad Libs Geschichte</h4>
+                                <button class="copy-btn" onclick="copyCode('code4-2')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code4-2" class="language-java">import java.util.Scanner;
+
+public class AdvancedMadLibs {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("=== Willkommen zum erweiterten Mad Libs Spiel! ===");
+        System.out.println("Füllen Sie die Lücken aus, um eine lustige Geschichte zu erstellen:\n");
+        
+        // Verschiedene Wortarten sammeln
+        System.out.print("Ein Adjektiv (z.B. lustig, groß, schnell): ");
+        String adjective1 = scanner.nextLine();
+        
+        System.out.print("Ein Name einer Person: ");
+        String personName = scanner.nextLine();
+        
+        System.out.print("Ein Tier: ");
+        String animal = scanner.nextLine();
+        
+        System.out.print("Ein Ort: ");
+        String place = scanner.nextLine();
+        
+        System.out.print("Ein Verb (endend mit -end): ");
+        String verb1 = scanner.nextLine();
+        
+        System.out.print("Ein Adjektiv (z.B. verrückt, süß, wild): ");
+        String adjective2 = scanner.nextLine();
+        
+        System.out.print("Eine Zahl: ");
+        int number = scanner.nextInt();
+        
+        // Input-Buffer leeren
+        scanner.nextLine();
+        
+        System.out.print("Ein Essen: ");
+        String food = scanner.nextLine();
+        
+        System.out.print("Ein Adjektiv (z.B. glücklich, überrascht, verwirrt): ");
+        String adjective3 = scanner.nextLine();
+        
+        // Die erweiterte Geschichte
+        System.out.println("\n=== Ihre Mad Libs Geschichte ===");
+        System.out.println("Es war einmal ein " + adjective1 + " Tag in " + place + ".");
+        System.out.println(personName + " ging spazieren und traf dabei einen " + animal + ".");
+        System.out.println("Der " + animal + " war " + adjective2 + " und " + verb1 + " fröhlich herum.");
+        System.out.println("Plötzlich fiel " + personName + " " + number + " Mal hin!");
+        System.out.println("Zum Glück hatte " + personName + " " + food + " dabei.");
+        System.out.println("Nach diesem Abenteuer war " + personName + " sehr " + adjective3 + "!");
+        
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-magic"></i> Interaktive Story-Templates</h3>
+                        <p>Erstellen Sie verschiedene Story-Templates, die der Benutzer auswählen kann.</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Story-Auswahl Programm</h4>
+                                <button class="copy-btn" onclick="copyCode('code4-3')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code4-3" class="language-java">import java.util.Scanner;
+
+public class StoryTemplates {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("=== Mad Libs Story-Auswahl ===");
+        System.out.println("Wählen Sie eine Geschichte:");
+        System.out.println("1. Zoo-Abenteuer");
+        System.out.println("2. Weltraum-Reise");
+        System.out.println("3. Piraten-Geschichte");
+        System.out.print("Ihre Wahl (1-3): ");
+        
+        int choice = scanner.nextInt();
+        scanner.nextLine(); // Input-Buffer leeren
+        
+        if (choice == 1) {
+            zooStory(scanner);
+        } else if (choice == 2) {
+            spaceStory(scanner);
+        } else if (choice == 3) {
+            pirateStory(scanner);
+        } else {
+            System.out.println("Ungültige Auswahl!");
+        }
+        
+        scanner.close();
+    }
+    
+    public static void zooStory(Scanner scanner) {
+        System.out.println("\n=== Zoo-Abenteuer ===");
+        System.out.print("Ein Adjektiv: ");
+        String adj1 = scanner.nextLine();
+        System.out.print("Ein Tier: ");
+        String animal = scanner.nextLine();
+        System.out.print("Ein Verb (endend mit -end): ");
+        String verb = scanner.nextLine();
+        
+        System.out.println("\nHeute ging ich in einen " + adj1 + " Zoo.");
+        System.out.println("Ich sah einen " + animal + ", der " + verb + " war!");
+    }
+    
+    public static void spaceStory(Scanner scanner) {
+        System.out.println("\n=== Weltraum-Reise ===");
+        System.out.print("Ein Adjektiv: ");
+        String adj1 = scanner.nextLine();
+        System.out.print("Ein Planet: ");
+        String planet = scanner.nextLine();
+        System.out.print("Ein Alien-Name: ");
+        String alien = scanner.nextLine();
+        
+        System.out.println("\nIch reiste zum " + adj1 + " Planeten " + planet + ".");
+        System.out.println("Dort traf ich " + alien + ", das freundlich winkte!");
+    }
+    
+    public static void pirateStory(Scanner scanner) {
+        System.out.println("\n=== Piraten-Geschichte ===");
+        System.out.print("Ein Piraten-Name: ");
+        String pirate = scanner.nextLine();
+        System.out.print("Ein Schatz: ");
+        String treasure = scanner.nextLine();
+        System.out.print("Ein Adjektiv: ");
+        String adj1 = scanner.nextLine();
+        
+        System.out.println("\nKapitän " + pirate + " suchte nach " + treasure + ".");
+        System.out.println("Es war ein " + adj1 + " Abenteuer auf hoher See!");
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-puzzle-piece"></i> Kreative Herausforderung: Eigene Story</h3>
+                        <p>Erstellen Sie Ihr eigenes Mad Libs Template und lassen Sie andere es ausfüllen!</p>
+                        
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Story-Ersteller</h4>
+                                <button class="copy-btn" onclick="copyCode('code4-4')">
+                                    <i class="fas fa-copy"></i> Kopieren
+                                </button>
+                            </div>
+                            <pre><code id="code4-4" class="language-java">import java.util.Scanner;
+
+public class StoryCreator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("=== Mad Libs Story-Ersteller ===");
+        System.out.println("Erstellen Sie Ihre eigene Geschichte!\n");
+        
+        // Story-Template erstellen
+        System.out.println("Geben Sie Ihre Geschichte ein und verwenden Sie [ADJEKTIV], [NOMEN], [VERB] als Platzhalter:");
+        System.out.println("Beispiel: Der [ADJEKTIV] [NOMEN] [VERB] über den [NOMEN].");
+        System.out.print("Ihre Geschichte: ");
+        String storyTemplate = scanner.nextLine();
+        
+        // Platzhalter ersetzen
+        String finalStory = createStoryFromTemplate(storyTemplate, scanner);
+        
+        System.out.println("\n=== Ihre fertige Geschichte ===");
+        System.out.println(finalStory);
+        
+        scanner.close();
+    }
+    
+    public static String createStoryFromTemplate(String template, Scanner scanner) {
+        String result = template;
+        
+        // Einfache Platzhalter-Ersetzung
+        while (result.contains("[ADJEKTIV]")) {
+            System.out.print("Geben Sie ein Adjektiv ein: ");
+            String adjective = scanner.nextLine();
+            result = result.replaceFirst("\\[ADJEKTIV\\]", adjective);
+        }
+        
+        while (result.contains("[NOMEN]")) {
+            System.out.print("Geben Sie ein Nomen ein: ");
+            String noun = scanner.nextLine();
+            result = result.replaceFirst("\\[NOMEN\\]", noun);
+        }
+        
+        while (result.contains("[VERB]")) {
+            System.out.print("Geben Sie ein Verb ein: ");
+            String verb = scanner.nextLine();
+            result = result.replaceFirst("\\[VERB\\]", verb);
+        }
+        
+        return result;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-rocket"></i> Praktische Anwendung</h3>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Idee: Familien-Mad Libs Abend</h4>
+                            <p>Erstellen Sie ein Programm, das verschiedene Mad Libs Geschichten für die ganze Familie bereitstellt. Jeder kann seine eigenen Wörter eingeben und am Ende werden alle Geschichten vorgelesen!</p>
+                            
+                            <div class="challenge-box">
+                                <h5><i class="fas fa-trophy"></i> Herausforderung:</h5>
+                                <p>Erstellen Sie ein Programm, das:</p>
+                                <ul>
+                                    <li>Mehrere verschiedene Story-Templates anbietet</li>
+                                    <li>Den Benutzer nach seinem Namen fragt</li>
+                                    <li>Die Geschichte mit dem Namen personalisiert</li>
+                                    <li>Eine zufällige Geschichte auswählt</li>
+                                    <li>Das Ergebnis in einer Datei speichert</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-tools"></i> Tipps & Tricks</h3>
+                        <div class="tips-grid">
+                            <div class="tip-item">
+                                <h4><i class="fas fa-book"></i> Story-Ideen</h4>
+                                <p>Verwenden Sie bekannte Geschichten und ersetzen Sie Schlüsselwörter durch Platzhalter</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-users"></i> Interaktivität</h4>
+                                <p>Fragen Sie nach dem Namen des Benutzers und verwenden Sie ihn in der Geschichte</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-palette"></i> Kreativität</h4>
+                                <p>Je verrückter die Prompts, desto lustiger wird die Geschichte!</p>
+                            </div>
+                            <div class="tip-item">
+                                <h4><i class="fas fa-save"></i> Speichern</h4>
+                                <p>Speichern Sie die besten Geschichten in einer Datei für später</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(5)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Arithmetic
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 5: Arithmetic -->
+                <div class="topic-content" id="topic-5">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-calculator"></i> Arithmetic 🧮</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Worum geht's?</h3>
+                        <p>In diesem Kapitel lernst du die arithmetischen Operatoren in Java kennen: Addition <code>+</code>, Subtraktion <code>-</code>, Multiplikation <code>*</code>, Division <code>/</code> und Modulo <code>%</code>. Außerdem behandeln wir Kurzschreibweisen (augmented assignment) und die Inkrement-/Dekrement-Operatoren <code>++</code> und <code>--</code>. Abschließend klären wir die Rechenreihenfolge (PEMDAS).</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Lernziele</h4>
+                            <ul>
+                                <li>Grundrechenarten mit Java-Operatoren sicher anwenden</li>
+                                <li>Restberechnung mit <code>%</code> verstehen und nutzen</li>
+                                <li>Kurzschreibweisen wie <code>+=</code>, <code>-=</code> effektiv einsetzen</li>
+                                <li>Unterschied zwischen Ganzzahl- und Gleitkommadivision erkennen</li>
+                                <li>Reihenfolge der Auswertung (PEMDAS) korrekt anwenden</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Grundrechenarten</h3>
+                        <p>Wir starten mit zwei Variablen <code>x</code> und <code>y</code>. Die Ergebnisse werden in <code>z</code> gespeichert.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Main.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-1" class="language-java">public class Main {
+    public static void main(String[] args) {
+        int x = 10;
+        int y = 2;
+        int z;
+
+        z = x + y; // Addition → 12
+        z = x - y; // Subtraktion → 8
+        z = x * y; // Multiplikation → 20
+        z = x / y; // Division → 5
+        z = x % y; // Modulo (Rest) → 0
+
+        System.out.println(z);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Hinweise</h4>
+                            <ul>
+                                <li><code>%</code> liefert den Rest einer Division: <code>10 % 3 == 1</code>.</li>
+                                <li>Bei <code>int</code>-Division gehen Nachkommastellen verloren (Ganzzahldivision).</li>
+                            </ul>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue einen kleinen „Tagessekunden-Rechner“: Input in Stunden, Minuten, Sekunden und gib die Gesamtdauer in Sekunden aus. Nutze <code>*</code>, <code>+</code> und ggf. <code>%</code> für Restberechnungen.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-bolt"></i> Modulo in der Praxis</h3>
+                        <p><code>%</code> ist nützlich, um zu prüfen, ob eine Zahl gerade ist oder zyklische Ereignisse (z. B. Minuten/ Sekunden) zu erkennen.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> EvenCheck.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-2" class="language-java">public class EvenCheck {
+    public static void main(String[] args) {
+        int n = 10;
+        if (n % 2 == 0) {
+            System.out.println(n + " ist gerade");
+        } else {
+            System.out.println(n + " ist ungerade");
+        }
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Implementiere einen „Pomodoro“-Timer: Alle 60 Sekunden (<code>sekunden % 60 == 0</code>) eine kurze Meldung ausgeben.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-compress-arrows-alt"></i> Augmented Assignment</h3>
+                        <p>Kurzschreibweisen fassen Zuweisung und Operation zusammen.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Shortcuts.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-3" class="language-java">public class Shortcuts {
+    public static void main(String[] args) {
+        int x = 10;
+        int y = 3;
+
+        x = x + y; // 13
+        x += y;    // 16
+        x -= y;    // 13
+        x *= y;    // 39
+        x /= y;    // 13 (Ganzzahldivision)
+        x %= y;    // 1
+
+        System.out.println(x);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Beachte</h4>
+                            <ul>
+                                <li><code>x /= 3</code> mit <code>x</code> als <code>int</code> schneidet Nachkommastellen ab.</li>
+                                <li>Für exakte Division nutze <code>double</code> (siehe unten).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-plus-square"></i> Inkrement/Dekrement</h3>
+                        <p>Häufig in Schleifen verwendet, um Zähler zu verändern.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> IncDec.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-4')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-4" class="language-java">public class IncDec {
+    public static void main(String[] args) {
+        int x = 1;
+        x = x + 1; // 2
+        x += 1;    // 3
+        x++;       // 4 (post-increment)
+
+        x--;       // 3 (post-decrement)
+        --x;       // 2 (pre-decrement)
+
+        System.out.println(x);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erstelle einen Klickzähler, der bei jedem Ereignis <code>counter++</code> erhöht und in der Konsole ausgibt.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-equals"></i> Ganzzahldivision vs. Gleitkomma</h3>
+                        <p>Mit <code>int</code> gehen Nachkommastellen verloren. Verwende <code>double</code>, um präzise Ergebnisse zu erhalten.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> DivisionTypes.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-5')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-5" class="language-java">public class DivisionTypes {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 3;
+        int intResult = a / b;       // 3
+
+        double precise = a / 3.0;    // 3.333...
+        // Alternative: (double)a / b
+
+        System.out.println(intResult);
+        System.out.println(precise);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Tipp</h4>
+                            <ul>
+                                <li>Mindestens ein Operand muss <code>double</code> sein, um Gleitkommadivision zu erhalten.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-stream"></i> Reihenfolge der Auswertung (PEMDAS)</h3>
+                        <p>Parentheses, Exponents, Multiplication/Division, Addition/Subtraction. In Java: von links nach rechts innerhalb derselben Priorität.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> OrderOfOperations.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code5-6')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code5-6" class="language-java">public class OrderOfOperations {
+    public static void main(String[] args) {
+        double result = 3 + 4 * (7 - 5) / 2.0; // 7.0
+        System.out.println(result);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue einen Ausdrucksrechner: Lasse vordefinierte Ausdrücke auswerten und erkläre Schritt für Schritt die Reihenfolge.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(6)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Shopping Cart Program
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 6: Shopping Cart Program -->
+                <div class="topic-content" id="topic-6">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-star"></i> Shopping Cart Program 🛒</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 6 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Ziel des Programms</h3>
+                        <p>Wir bauen ein kleines Einkaufswagen-Programm: Der Benutzer gibt einen Artikelnamen, einen Stückpreis und eine Menge ein. Das Programm berechnet daraus den Gesamtpreis. Ideal, um <code>Scanner</code>-Eingaben zu üben und Datentypen sinnvoll einzusetzen.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Was du lernst</h4>
+                            <ul>
+                                <li>Nutzereingaben mit <code>Scanner</code> verarbeiten (<code>nextLine</code>, <code>nextDouble</code>, <code>nextInt</code>)</li>
+                                <li>Zwischenergebnisse berechnen und ausgeben</li>
+                                <li>Zeichen (<code>char</code>) für Währungssymbole verwenden</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Programmstruktur</h3>
+                        <p>Die folgende Version orientiert sich am Video, minimal angepasst für VS Code.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Main.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code6-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code6-1" class="language-java">import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        // SHOPPING CART PROGRAM
+        Scanner scanner = new Scanner(System.in);
+
+        String item;
+        double price;
+        int quantity;
+        char currency = '$';
+        double total;
+
+        System.out.print("What item would you like to buy?: ");
+        item = scanner.nextLine();
+
+        System.out.print("What is the price for each?: ");
+        price = scanner.nextDouble();
+
+        System.out.print("How many would you like?: ");
+        quantity = scanner.nextInt();
+
+        total = price * quantity;
+
+        System.out.println("\nYou have bought " + quantity + " " + item + "(s)");
+        System.out.println("Your total is " + currency + total);
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Hinweise</h4>
+                            <ul>
+                                <li><code>nextLine()</code> liest eine ganze Zeile inkl. Leerzeichen (für Artikelnamen praktisch).</li>
+                                <li>Die Berechnung erfolgt über <code>total = price * quantity</code>.</li>
+                                <li>In VS Code kannst du mit <code>F5</code> starten; stelle sicher, dass die Java-Erweiterung installiert ist.</li>
+                            </ul>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erweitere das Programm um eine einfache Mehrwertsteuer-Berechnung und runde das Ergebnis auf zwei Nachkommastellen.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cart-plus"></i> Erweiterung: Formatierte Ausgabe</h3>
+                        <p>Mit <code>String.format</code> bzw. <code>System.out.printf</code> kannst du Preise sauber formatiert ausgeben.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> FormattedTotal.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code6-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code6-2" class="language-java">public class FormattedTotal {
+    public static void main(String[] args) {
+        double price = 14.99;
+        int quantity = 3;
+        double total = price * quantity; // 44.97
+
+        System.out.printf("Your total is $%.2f\n", total);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue Rabatt-Logik ein: z. B. ab Menge ≥ 10 gibt es 10% Nachlass. Gib den Rabatt und den Endbetrag formatiert aus.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Input-Fallen vermeiden</h3>
+                        <p>Wenn du nach <code>nextInt()</code> bzw. <code>nextDouble()</code> erneut einen String lesen willst, leere den Puffer mit <code>scanner.nextLine()</code>.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> BufferFix.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code6-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code6-3" class="language-java">import java.util.Scanner;
+
+public class BufferFix {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("How many would you like?: ");
+        int quantity = scanner.nextInt();
+        scanner.nextLine(); // Buffer leeren
+
+        System.out.print("Enter a note: ");
+        String note = scanner.nextLine();
+
+        System.out.println(quantity + " items - note: " + note);
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(7)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: If Statements
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 7: If Statements -->
+                <div class="topic-content" id="topic-7">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-question-circle"></i> If Statements 🤔</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 10 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist ein If-Statement?</h3>
+                        <p>Ein <code>if</code>-Statement führt einen Code-Block aus, wenn eine Bedingung <code>true</code> ist. Mit <code>else if</code> und <code>else</code> kannst du Alternativen formulieren. Du arbeitest dabei häufig mit <code>boolean</code>-Werten oder Vergleichen wie <code>==</code>, <code>&gt;=</code>, <code>&lt;</code>.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Kerngedanken</h4>
+                            <ul>
+                                <li>Reihenfolge zählt: Bedingungen werden von oben nach unten geprüft.</li>
+                                <li><code>==</code> ist Vergleich, <code>=</code> ist Zuweisung (nicht verwechseln!).</li>
+                                <li>Nur der erste zutreffende Zweig wird ausgeführt.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-user-check"></i> Altersprüfung mit If/Else If/Else</h3>
+                        <p>Beispiel aus dem Video, leicht erweitert um sinnvolle Reihenfolge.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> AgeCheck.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code7-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code7-1" class="language-java">public class AgeCheck {
+    public static void main(String[] args) {
+        int age = 19;
+
+        if (age &lt; 0) {
+            System.out.println("You haven't been born yet");
+        } else if (age == 0) {
+            System.out.println("You are a baby");
+        } else if (age &gt;= 65) {
+            System.out.println("You are a senior");
+        } else if (age &gt;= 18) {
+            System.out.println("You are an adult");
+        } else {
+            System.out.println("You are a child");
+        }
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Schreibe eine einfache "Alterskategorie"-Funktion, die für verschiedene Altersbereiche Labels zurückgibt (z. B. Kind, Teenager, Erwachsener, Senior) und nutze sie in mehreren Programmen.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-keyboard"></i> If-Statements mit Nutzereingabe</h3>
+                        <p>Jetzt wie im Video mit <code>Scanner</code> Eingaben kombinieren.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> AgePrompt.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code7-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code7-2" class="language-java">import java.util.Scanner;
+
+public class AgePrompt {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter your age: ");
+        int age = scanner.nextInt();
+
+        if (age &lt; 0) {
+            System.out.println("You haven't been born yet");
+        } else if (age == 0) {
+            System.out.println("You are a baby");
+        } else if (age &gt;= 65) {
+            System.out.println("You are a senior");
+        } else if (age &gt;= 18) {
+            System.out.println("You are an adult");
+        } else {
+            System.out.println("You are a child");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="explanation">
+                            <h4><i class="fas fa-question-circle"></i> Hinweis</h4>
+                            <ul>
+                                <li>Reihenfolge so wählen, dass speziellere Fälle (z. B. <code>&gt;= 65</code>) vor allgemeineren (<code>&gt;= 18</code>) kommen.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-signature"></i> Strings prüfen: leer oder nicht?</h3>
+                        <p>Wie im Video: Prüfe, ob ein Name eingegeben wurde.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> NameCheck.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code7-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code7-3" class="language-java">import java.util.Scanner;
+
+public class NameCheck {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter your name: ");
+        String name = scanner.nextLine();
+
+        if (name.isEmpty()) {
+            System.out.println("You didn't enter your name");
+        } else {
+            System.out.println("Hello " + name + "!");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-toggle-on"></i> Boolean direkt nutzen</h3>
+                        <p>Booleans können direkt als Bedingung verwendet werden (kein <code>== true</code> nötig).</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> StudentCheck.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code7-4')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code7-4" class="language-java">import java.util.Scanner;
+
+public class StudentCheck {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Are you a student? (true/false): ");
+        boolean isStudent = scanner.nextBoolean();
+
+        if (isStudent) {
+            System.out.println("You are a student");
+        } else {
+            System.out.println("You are not a student");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue einen kleinen Onboarding-Dialog: Name prüfen, Alter kategorisieren, Student-Status auswerten und personalisierte Ausgabe generieren.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(8)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Random Numbers
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 8: Random Numbers -->
+                <div class="topic-content" id="topic-8">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-random"></i> Random Numbers 🔀</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 5 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Warum Zufallszahlen?</h3>
+                        <p>Mit der Klasse <code>java.util.Random</code> kannst du Zufallszahlen für Spiele, Simulationen, Tests und mehr erzeugen. Du kannst ganze Zahlen, Gleitkommazahlen oder Wahrheitswerte generieren.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Quickstart</h4>
+                            <ul>
+                                <li><code>Random random = new Random();</code> erzeugt einen Zufallsgenerator.</li>
+                                <li><code>nextInt(min, maxExclusive)</code> liefert ein <code>int</code> im Bereich [min, max).</li>
+                                <li><code>nextDouble()</code> liefert ein <code>double</code> in [0.0, 1.0).</li>
+                                <li><code>nextBoolean()</code> liefert zufällig <code>true</code> oder <code>false</code>.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-dice"></i> Ganze Zahlen im Bereich</h3>
+                        <p>Beispiel aus dem Video: Würfelwurf (1 bis 6). Beachte: obere Grenze ist exklusiv.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> DiceRoll.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code8-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code8-1" class="language-java">import java.util.Random;
+
+public class DiceRoll {
+    public static void main(String[] args) {
+        Random random = new Random();
+        int number = random.nextInt(1, 7); // 1..6
+        System.out.println(number);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Simuliere drei Würfelwürfe und gib die Summe aus. Nutze <code>nextInt(1, 7)</code> dreimal.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-percent"></i> Zufällige Double-Werte</h3>
+                        <p><code>nextDouble()</code> erzeugt Werte in [0.0, 1.0). Du kannst einen Zielbereich skalieren.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> RandomDouble.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code8-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code8-2" class="language-java">import java.util.Random;
+
+public class RandomDouble {
+    public static void main(String[] args) {
+        Random random = new Random();
+        double r = random.nextDouble(); // [0.0, 1.0)
+        double scaled = 10.0 + r * (20.0 - 10.0); // [10.0, 20.0)
+        System.out.println(r);
+        System.out.println(scaled);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-coins"></i> Zufälliger Boolean: Münzwurf</h3>
+                        <p>Mit <code>nextBoolean()</code> lässt sich ein Münzwurf (HEADS/TAILS) simulieren.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> CoinFlip.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code8-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code8-3" class="language-java">import java.util.Random;
+
+public class CoinFlip {
+    public static void main(String[] args) {
+        Random random = new Random();
+        boolean isHeads = random.nextBoolean();
+
+        if (isHeads) {
+            System.out.println("HEADS");
+        } else {
+            System.out.println("TAILS");
+        }
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erstelle ein „Best-of-5“-Münzwurfspiel und zähle die Anzahl der HEADS/TAILS-Siege.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(9)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Math Class
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 9: Math Class -->
+                <div class="topic-content" id="topic-9">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-square-root-alt"></i> Math Class 📐</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 10 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Wichtige Konstanten & Methoden</h3>
+                        <p>Die Klasse <code>Math</code> bietet Konstanten wie <code>PI</code> und <code>E</code> sowie viele nützliche Methoden: <code>pow</code>, <code>abs</code>, <code>sqrt</code>, <code>round</code>, <code>ceil</code>, <code>floor</code>, <code>max</code>, <code>min</code> u. v. m.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> MathBasics.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code9-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code9-1" class="language-java">public class MathBasics {
+    public static void main(String[] args) {
+        System.out.println(Math.PI); // 3.14159...
+        System.out.println(Math.E);  // 2.71828...
+
+        double result;
+        result = Math.pow(2, 5);    // 32.0
+        result = Math.abs(-5);       // 5.0
+        result = Math.sqrt(9);       // 3.0
+        result = Math.round(3.14);   // 3.0
+        result = Math.ceil(3.14);    // 4.0
+        result = Math.floor(3.99);   // 3.0
+        result = Math.max(10, 20);   // 20.0
+        result = Math.min(10, 20);   // 10.0
+
+        System.out.println(result);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erstelle eine kleine „Calculator Utils“-Klasse, die häufige Berechnungen kapselt (z. B. <code>clamp</code>, <code>lerp</code>, <code>degToRad</code>, <code>radToDeg</code>).</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-ruler-combined"></i> Übung 1: Hypotenuse berechnen</h3>
+                        <p>Gegeben die Katheten <code>a</code> und <code>b</code>, berechne die Hypotenuse <code>c</code> mit <code>c = sqrt(a^2 + b^2)</code>.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> Hypotenuse.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code9-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code9-2" class="language-java">import java.util.Scanner;
+
+public class Hypotenuse {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter length of side a: ");
+        double a = scanner.nextDouble();
+        System.out.print("Enter length of side b: ");
+        double b = scanner.nextDouble();
+
+        double c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));
+
+        System.out.println("The hypotenuse (c) is: " + c + " cm");
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erstelle einen kleinen „Dreiecksrechner“, der je nach Eingabe (z. B. zwei Seiten, ein Winkel) fehlende Größen berechnet.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-circle"></i> Übung 2: Umfang, Fläche, Volumen</h3>
+                        <p>Gegeben ein Radius <code>r</code>: Umfang eines Kreises, Fläche des Kreises, Volumen einer Kugel berechnen.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> CircleSphere.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code9-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code9-3" class="language-java">import java.util.Scanner;
+
+public class CircleSphere {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter the radius: ");
+        double r = scanner.nextDouble();
+
+        double circumference = 2 * Math.PI * r;            // Kreis-Umfang
+        double area = Math.PI * Math.pow(r, 2);            // Kreis-Fläche
+        double volume = (4.0 / 3.0) * Math.PI * Math.pow(r, 3); // Kugel-Volumen
+
+        System.out.printf("Circumference: %.1f cm\n", circumference);
+        System.out.printf("Area: %.1f cm^2\n", area);
+        System.out.printf("Volume: %.1f cm^3\n", volume);
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue einen „Einheiten-Konverter“ (cm/m, Zoll, Liter), der Ergebnisse korrekt formatiert ausgibt (z. B. <code>printf</code> für Nachkommastellen).</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(10)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Printf
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 10: Printf -->
+                <div class="topic-content" id="topic-10">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-print"></i> Printf 🖨️</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Warum printf?</h3>
+                        <p><code>System.out.printf()</code> formatiert Ausgaben mit Platzhaltern. Statt Konkatenation nutzt du Format-Strings mit Spezifikatoren.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Häufige Spezifikatoren</h4>
+                            <ul>
+                                <li><code>%s</code>: String</li>
+                                <li><code>%c</code>: char</li>
+                                <li><code>%d</code>: int</li>
+                                <li><code>%f</code>: double (floating point)</li>
+                                <li><code>%b</code>: boolean</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-list"></i> Grundlegende Verwendung</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> PrintfBasics.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code10-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code10-1" class="language-java">public class PrintfBasics {
+    public static void main(String[] args) {
+        String name = "SpongeBob";
+        char firstLetter = 'S';
+        int age = 30;
+        double height = 60.5;
+        boolean isEmployed = true;
+
+        System.out.printf("Hello %s\n", name);
+        System.out.printf("Your name starts with %c\n", firstLetter);
+        System.out.printf("You are %d years old\n", age);
+        System.out.printf("You are %.1f inches tall\n", height);
+        System.out.printf("Employed: %b\n", isEmployed);
+
+        System.out.printf("%s is %d years old\n", name, age);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-sliders-h"></i> Präzision, Flags und Breite</h3>
+                        <p>Steuere Nachkommastellen, Vorzeichen, Gruppierung und Ausrichtung.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> PrintfFormatting.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code10-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code10-2" class="language-java">public class PrintfFormatting {
+    public static void main(String[] args) {
+        double p1 = 9.99, p2 = 10.15, p3 = -54.10;
+
+        // Precision
+        System.out.printf("%.1f\n", p1); // 10.0
+        System.out.printf("%.2f\n", p2); // 10.15
+        System.out.printf("%.3f\n", p3); // -54.100
+
+        // Flags
+        System.out.printf("%+.2f\n", p1); // +10.00 (Plus für positive)
+        System.out.printf("%,.2f\n", 1234567.89); // 1,234,567.89 (Tausendertrennzeichen)
+        System.out.printf("%(,.2f\n", -1234.5); // (1,234.50) (Klammern für negative)
+        System.out.printf("% .2f\n", p2); //  10.15 (Leerzeichen für positive)
+
+        // Width & Padding
+        int id1 = 1, id2 = 23, id3 = 456, id4 = 7890;
+        System.out.printf("%04d\n%04d\n%04d\n%04d\n", id1, id2, id3, id4); // Zero-Pad
+        System.out.printf("%4d\n%4d\n%4d\n%4d\n", id1, id2, id3, id4);   // Rechtsbündig
+        System.out.printf("%-4d\n%-4d\n%-4d\n%-4d\n", id1, id2, id3, id4); // Linksbündig
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Formatiere eine „Rechnung“ mit sauber ausgerichteten Spalten (Menge, Artikel, Einzelpreis, Gesamtpreis) inklusive Tausendertrennzeichen und zwei Nachkommastellen.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(11)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Compound Interest Calculator
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 11: Compound Interest Calculator -->
+                <div class="topic-content" id="topic-11">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-coins"></i> Compound Interest Calculator 💸</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Ziel</h3>
+                        <p>Berechne den Endbetrag eines Investments mit Zinseszins. Formel: <code>A = P * (1 + r/n)^(n*t)</code> mit <code>P</code> = Anfangskapital, <code>r</code> = Zinssatz (Dezimal), <code>n</code> = Zinsperioden pro Jahr, <code>t</code> = Jahre.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Eingaben</h4>
+                            <ul>
+                                <li><strong>Principal (P)</strong>: Anfangsbetrag (double)</li>
+                                <li><strong>Rate (r)</strong>: Jahreszins in Prozent, dann durch 100 teilen</li>
+                                <li><strong>Times Compounded (n)</strong>: z. B. 1 (jährlich), 4 (vierteljährlich), 12 (monatlich)</li>
+                                <li><strong>Years (t)</strong>: Laufzeit in Jahren</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-cogs"></i> Grundversion</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> CompoundInterest.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code11-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code11-1" class="language-java">import java.util.Scanner;
+
+public class CompoundInterest {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter the principal amount: ");
+        double principal = scanner.nextDouble();
+
+        System.out.print("Enter the interest rate (percent): ");
+        double rate = scanner.nextDouble();
+        rate /= 100.0; // Prozent -> Dezimal
+
+        System.out.print("Enter the number of times compounded per year: ");
+        int n = scanner.nextInt();
+
+        System.out.print("Enter the number of years: ");
+        int years = scanner.nextInt();
+
+        double amount = principal * Math.pow(1 + rate / n, n * years);
+
+        System.out.println("\nAmount after " + years + " years is $" + amount);
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Baue eine Variante mit monatlichen Sparbeiträgen (Sparrate), die zusätzlich zum Zinseszins aufaddiert werden.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-receipt"></i> Formatierte Ausgabe</h3>
+                        <p>Mit <code>printf</code> kannst du den Betrag sauber auf zwei Nachkommastellen formatieren.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> CompoundInterestFormatted.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code11-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code11-2" class="language-java">import java.util.Scanner;
+
+public class CompoundInterestFormatted {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter the principal amount: ");
+        double principal = scanner.nextDouble();
+
+        System.out.print("Enter the interest rate (percent): ");
+        double rate = scanner.nextDouble() / 100.0;
+
+        System.out.print("Enter the number of times compounded per year: ");
+        int n = scanner.nextInt();
+
+        System.out.print("Enter the number of years: ");
+        int years = scanner.nextInt();
+
+        double amount = principal * Math.pow(1 + rate / n, n * years);
+
+        System.out.printf("\nAmount after %d years is $%.2f\n", years, amount);
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(12)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Nested If Statements
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 12: Nested If Statements -->
+                <div class="topic-content" id="topic-12">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-ticket-alt"></i> Nested If Statements 🎟️</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 6 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Idee</h3>
+                        <p>Verschachtelte <code>if</code>-Statements prüfen eine weitere Bedingung innerhalb eines bereits zutreffenden Zweigs. Beispiel: Ticketpreise mit Studenten- und Senior-Rabatten.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Regeln</h4>
+                            <ul>
+                                <li>Nur der erste zutreffende Pfad wird ausgeführt.</li>
+                                <li>Mit verschachtelten <code>if</code>s kannst du kombinierte Fälle ausdrücken.</li>
+                                <li>Ordne Bedingungen von spezifisch nach allgemein.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-percentage"></i> Beispiel: Kinorabatte</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> NestedDiscounts.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code12-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code12-1" class="language-java">public class NestedDiscounts {
+    public static void main(String[] args) {
+        boolean isStudent = true;
+        boolean isSenior = true;
+        double price = 9.99;
+
+        if (isStudent) {
+            if (isSenior) {
+                System.out.println("You get a senior discount of 20%");
+                System.out.println("You get a student discount of 10%");
+                price *= 0.7; // 30% gesamt
+            } else {
+                System.out.println("You get a student discount of 10%");
+                price *= 0.9;
+            }
+        } else {
+            if (isSenior) {
+                System.out.println("You get a senior discount of 20%");
+                price *= 0.8;
+            } else {
+                price *= 1.0;
+            }
+        }
+
+        System.out.printf("The price of a ticket is: $%.2f\n", price);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erweitere das Beispiel um Uhrzeiten (z. B. Matinee-Rabatt) und Sitzkategorie (Premium/Standard) mit weiteren verschachtelten Bedingungen.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-balance-scale"></i> Alternative: Klarere Reihenfolge</h3>
+                        <p>Je nach Logik kann eine geordnete Kette von <code>if/else if</code> ohne Verschachtelung übersichtlicher sein.</p>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> DiscountsFlat.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code12-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code12-2" class="language-java">public class DiscountsFlat {
+    public static void main(String[] args) {
+        boolean isStudent = true;
+        boolean isSenior = false;
+        double price = 9.99;
+
+        if (isStudent && isSenior) {
+            price *= 0.7; // 30%
+        } else if (isStudent) {
+            price *= 0.9; // 10%
+        } else if (isSenior) {
+            price *= 0.8; // 20%
+        } else {
+            price *= 1.0;
+        }
+
+        System.out.printf("The price of a ticket is: $%.2f\n", price);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(13)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: String Methods
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 13: String Methods -->
+                <div class="topic-content" id="topic-13">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-font"></i> String Methods 🧵</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 10 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Überblick</h3>
+                        <p>Wichtige Methoden: <code>length()</code>, <code>charAt()</code>, <code>indexOf()</code>, <code>lastIndexOf()</code>, <code>toUpperCase()</code>, <code>toLowerCase()</code>, <code>trim()</code>, <code>replace()</code>, <code>isEmpty()</code>, <code>contains()</code>, <code>equals()</code>, <code>equalsIgnoreCase()</code>.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-list"></i> Häufig genutzte Operationen</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> StringBasics.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code13-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code13-1" class="language-java">public class StringBasics {
+    public static void main(String[] args) {
+        String name = "Bro Code"; // Beispiel mit Leerzeichen
+
+        int length = name.length();
+        char first = name.charAt(0); // 'B'
+        int firstO = name.indexOf('o'); // 2
+        int lastO = name.lastIndexOf('o'); // 5
+
+        name = name.toUpperCase();
+        name = name.toLowerCase();
+
+        name = "   " + name + "   ";
+        name = name.trim();
+
+        name = name.replace('o', 'a');
+
+        boolean empty = name.isEmpty();
+        boolean hasSpace = name.contains(" ");
+        boolean eq = name.equals("password");
+        boolean eqIgnore = name.equalsIgnoreCase("Password");
+
+        System.out.println(length);
+        System.out.println(first);
+        System.out.println(firstO + ", " + lastO);
+        System.out.println(name);
+        System.out.println(empty + ", " + hasSpace + ", " + eq + ", " + eqIgnore);
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Validiere Benutzernamen: Mindestlänge, keine Leerzeichen, nur erlaubte Zeichen; gebe hilfreiche Fehlermeldungen aus.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-check"></i> Eingabeprüfung mit Strings</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> StringValidation.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code13-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code13-2" class="language-java">import java.util.Scanner;
+
+public class StringValidation {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter your name: ");
+        String name = scanner.nextLine();
+
+        if (name.isEmpty()) {
+            System.out.println("You didn't enter your name");
+        } else if (name.contains(" ")) {
+            System.out.println("Your name contains a space");
+        } else if (name.equalsIgnoreCase("password")) {
+            System.out.println("Your name can't be password");
+        } else {
+            System.out.println("Hello " + name + "!");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(14)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Substrings
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 14: Substrings -->
+                <div class="topic-content" id="topic-14">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-at"></i> Substrings 📧</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist ein Substring?</h3>
+                        <p><code>substring(beginIndex, endIndex)</code> extrahiert einen Teilstring: Startindex inklusiv, Endindex exklusiv. <code>substring(beginIndex)</code> nimmt alles bis zum Ende.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-list"></i> Grundlagen</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> SubstringBasics.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code14-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code14-1" class="language-java">public class SubstringBasics {
+    public static void main(String[] args) {
+        String email = "bro1123@gmail.com";
+
+        String username = email.substring(0, email.indexOf('@'));
+        String domain = email.substring(email.indexOf('@') + 1);
+
+        System.out.println(username);
+        System.out.println(domain);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-envelope"></i> Email Slicer mit Validierung</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> EmailSlicer.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code14-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code14-2" class="language-java">import java.util.Scanner;
+
+public class EmailSlicer {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter your email: ");
+        String email = scanner.nextLine();
+
+        if (email.contains("@")) {
+            int at = email.indexOf('@');
+            String username = email.substring(0, at);
+            String domain = email.substring(at + 1);
+
+            System.out.println(username);
+            System.out.println(domain);
+        } else {
+            System.out.println("Emails must contain the '@' character");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erweitere die Validierung: Keine Leerzeichen, genau ein <code>@</code>, Domain enthält einen Punkt, Nutzername nicht leer.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(15)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Weight Converter
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 15: Weight Converter -->
+                <div class="topic-content" id="topic-15">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-weight-hanging"></i> Weight Converter 🏋️</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Ziel</h3>
+                        <p>Konvertiere Gewichte zwischen Pfund (lbs) und Kilogramm (kg) mit Benutzereingaben und <code>if</code>-Abzweigungen.</p>
+                        <div class="info-box">
+                            <h4><i class="fas fa-info-circle"></i> Optionen</h4>
+                            <ul>
+                                <li>1: lbs → kg</li>
+                                <li>2: kg → lbs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-exchange-alt"></i> Grundversion</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> WeightConverter.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code15-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code15-1" class="language-java">import java.util.Scanner;
+
+public class WeightConverter {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Weight Conversion Program");
+        System.out.println("1: Convert lbs to kg");
+        System.out.println("2: Convert kg to lbs");
+        System.out.print("Choose an option: ");
+
+        int choice = scanner.nextInt();
+
+        double weight;
+        double newWeight;
+
+        if (choice == 1) {
+            System.out.print("Enter weight in lbs: ");
+            weight = scanner.nextDouble();
+            newWeight = weight * 0.453592;
+            System.out.println("New weight in kg is " + newWeight + " kg");
+        } else if (choice == 2) {
+            System.out.print("Enter weight in kg: ");
+            weight = scanner.nextDouble();
+            newWeight = weight * 2.20462;
+            System.out.println("New weight in lbs is " + newWeight + " lb");
+        } else {
+            System.out.println("That was not a valid choice");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-receipt"></i> Formatierte Ausgabe</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> WeightConverterFormatted.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code15-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code15-2" class="language-java">import java.util.Scanner;
+
+public class WeightConverterFormatted {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Weight Conversion Program");
+        System.out.println("1: Convert lbs to kg");
+        System.out.println("2: Convert kg to lbs");
+        System.out.print("Choose an option: ");
+
+        int choice = scanner.nextInt();
+
+        if (choice == 1) {
+            System.out.print("Enter weight in lbs: ");
+            double lbs = scanner.nextDouble();
+            double kg = lbs * 0.453592;
+            System.out.printf("New weight in kg is %.2f kg\n", kg);
+        } else if (choice == 2) {
+            System.out.print("Enter weight in kg: ");
+            double kg = scanner.nextDouble();
+            double lbs = kg * 2.20462;
+            System.out.printf("New weight in lbs is %.2f lb\n", lbs);
+        } else {
+            System.out.println("That was not a valid choice");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Füge Unterstützung für Gramm/Unzen hinzu und ermögliche wiederholte Konvertierungen in einer Schleife, bis der Nutzer beendet.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(16)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Ternary Operator
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 16: Ternary Operator -->
+                <div class="topic-content" id="topic-16">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-question"></i> Ternary Operator ❔</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 5 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Was ist der Ternary Operator?</h3>
+                        <p>Kurzform von <code>if/else</code>: <code>bedingung ? wertWennTrue : wertWennFalse</code>. Ideal für einfache Entscheidungen.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-check"></i> Pass/Fail</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> PassFail.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code16-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code16-1" class="language-java">public class PassFail {
+    public static void main(String[] args) {
+        int score = 75;
+        String result = (score >= 60) ? "PASS" : "FAIL";
+        System.out.println(result);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-divide"></i> Gerade/Ungerade</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> EvenOdd.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code16-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code16-2" class="language-java">public class EvenOdd {
+    public static void main(String[] args) {
+        int number = 4;
+        String type = (number % 2 == 0) ? "even" : "odd";
+        System.out.println(type);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-clock"></i> AM/PM</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> AmPm.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code16-3')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code16-3" class="language-java">public class AmPm {
+    public static void main(String[] args) {
+        int hours = 13; // 1 PM
+        String period = (hours < 12) ? "AM" : "PM";
+        System.out.println(period);
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-percentage"></i> Steuersatz</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> TaxRate.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code16-4')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code16-4" class="language-java">public class TaxRate {
+    public static void main(String[] args) {
+        double income = 60000;
+        double rate = (income >= 40000) ? 0.25 : 0.15;
+        System.out.println(rate);
+    }
+}
+</code></pre>
+                        </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(17)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Temperature Converter
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 17: Temperature Converter -->
+                <div class="topic-content" id="topic-17">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-thermometer-half"></i> Temperature Converter 🌡️</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 8 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Ziel</h3>
+                        <p>Konvertiere Temperaturen zwischen Celsius (C) und Fahrenheit (F). Hier üben wir den Ternary-Operator und Eingaben mit <code>Scanner</code>.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-exchange-alt"></i> Umsetzung mit Ternary</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> TemperatureConverter.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code17-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code17-1" class="language-java">import java.util.Scanner;
+
+public class TemperatureConverter {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter temperature: ");
+        double temp = scanner.nextDouble();
+
+        System.out.print("Convert to Celsius or Fahrenheit (C/F): ");
+        String unit = scanner.next().toUpperCase();
+
+        double newTemp = unit.equals("C")
+                ? (temp - 32) * 5.0 / 9.0
+                : (temp * 9.0 / 5.0) + 32;
+
+        System.out.printf("%.1f° %s\n", newTemp, unit);
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                        <div class="application-idea">
+                            <h4><i class="fas fa-lightbulb"></i> Anwendungsidee</h4>
+                            <p>Erweitere den Converter um Kelvin (K) und eine Schleife, die mehrere Konvertierungen ermöglicht.</p>
+                        </div>
+                    </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(18)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Enhanced Switches
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Topic 18: Enhanced Switches -->
+                <div class="topic-content" id="topic-18">
+                    <div class="topic-header">
+                        <h2><i class="fas fa-lightbulb"></i> Enhanced Switches 💡</h2>
+                        <div class="topic-meta">
+                            <span class="difficulty beginner">Einsteiger</span>
+                            <span class="duration"><i class="fas fa-clock"></i> 6 Minuten</span>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-lightbulb"></i> Warum Enhanced Switch?</h3>
+                        <p>Ersetzt lange <code>if/else if</code>-Ketten. Syntax: <code>switch(value) { case A, B -> ...; default -> ...; }</code> (ab Java 14).</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-calendar-day"></i> Wochentag (User Input)</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> EnhancedSwitchDays.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code18-1')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code18-1" class="language-java">import java.util.Scanner;
+
+public class EnhancedSwitchDays {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter the day of the week: ");
+        String day = scanner.nextLine();
+
+        switch (day) {
+            case "Monday", "Tuesday", "Wednesday", "Thursday", "Friday" ->
+                System.out.println("It is a weekday");
+            case "Saturday", "Sunday" ->
+                System.out.println("It is the weekend");
+            default ->
+                System.out.println(day + " is not a day");
+        }
+
+        scanner.close();
+    }
+}
+</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h3><i class="fas fa-random"></i> Vergleich: if/else vs. switch</h3>
+                        <div class="code-example">
+                            <div class="code-header">
+                                <h4><i class="fas fa-code"></i> SwitchVsIf.java</h4>
+                                <button class="copy-btn" onclick="copyCode('code18-2')"><i class="fas fa-copy"></i> Kopieren</button>
+                            </div>
+<pre><code id="code18-2" class="language-java">public class SwitchVsIf {
+    public static void main(String[] args) {
+        String day = "Friday";
+
+        // if/else
+        if (day.equals("Monday") || day.equals("Tuesday") || day.equals("Wednesday") || day.equals("Thursday") || day.equals("Friday")) {
+            System.out.println("It is a weekday");
+        } else if (day.equals("Saturday") || day.equals("Sunday")) {
+            System.out.println("It is the weekend");
+        } else {
+            System.out.println(day + " is not a day");
+        }
+
+        // enhanced switch
+        switch (day) {
+            case "Monday", "Tuesday", "Wednesday", "Thursday", "Friday" -> System.out.println("It is a weekday");
+            case "Saturday", "Sunday" -> System.out.println("It is the weekend");
+            default -> System.out.println(day + " is not a day");
+        }
+    }
+}
+</code></pre>
+                        </div>
+
+                    <div class="next-topic">
+                        <a href="#" class="btn btn-primary" onclick="showTopic(19)">
+                            <i class="fas fa-arrow-right"></i> Nächstes Thema: Calculator Program
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

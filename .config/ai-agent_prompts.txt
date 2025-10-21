@@ -1,0 +1,10 @@
+Erstelle aus dem Videos in @videos.md eine vollständige Java-Dokumentation, die den Inhalt des Videos inhaltlich korrekt, nachvollziehbar und lernorientiert aufbereitet. Nutze die Videobeschreibung, Timestamps und das Transkript, um die Themen präzise und verständlich zu strukturieren.
+Die Zielgruppe sind Selbstlerner mit ersten Programmiererfahrungen, die die Grundlagen bereits kennen und jetzt tiefer in Themen wie Kontrollstrukturen, Switch-Statements, Arrays, Methoden sowie Klassen und Objekte einsteigen möchten.
+Am Anfang jedes Themas steht eine verständliche, einsteigerfreundliche Erklärung, die den Inhalt auch für Lernende mit wenig Erfahrung nachvollziehbar macht. Danach folgt ein passendes Beispiel direkt aus dem Video. Diese Beispiele sollen unverändert bleiben, nur minimal angepasst, wenn im Video IntelliJ genutzt wird – in der Webseite wird stattdessen Visual Studio Code als Referenzumgebung verwendet. Nach jedem Beispiel soll eine kurze Anwendungsidee stehen, wie sich das Gelernte praktisch einsetzen lässt.
+Die Themen sollen über Buttons oder eine Seitenleiste auswählbar sein. Beim Klicken wird die jeweilige Dokumentation dynamisch angezeigt, während andere Themen ausgeblendet werden.
+Jedes Beispiel soll als formatiertes Codefeld mit Copy-Button dargestellt werden. Interaktive Elemente können genutzt werden, um die Lernfreundlichkeit zu erhöhen.
+Fokussiere dich auf ein Thema pro Prompt, beginnend mit Thema [HIER EINFÜGEN], da jedes Video einzeln behandelt wird. Achte auf didaktische Klarheit, natürliche Sprache und praxisorientierte Vermittlung, damit die Inhalte direkt beim Lernen und Programmieren angewendet werden können.
+
+
+
+Füge nun bitte das nächste Thema zur Webseite hinzu.
